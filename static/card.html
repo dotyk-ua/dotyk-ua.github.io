@@ -4,13 +4,13 @@ html{background:#08080a;overflow:hidden}
 body{position:absolute;left:50%;top:50%;width:1080px;height:1920px;background:#08080a;color:#fff;font-family:system-ui,-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,sans-serif}
 #s{position:absolute;inset:0;perspective:2200px}
 #s>*{position:absolute}
-#light{inset:0;background:radial-gradient(ellipse 720px 820px at 540px 760px,#62626c 0%,#2a2a30 42%,transparent 100%)}
+#light{inset:-1000px;background:radial-gradient(ellipse 720px 820px at 1540px 1760px,#62626c 0%,#2a2a30 42%,transparent 100%)}
 #card{left:100px;top:330px;width:880px;height:556px;border-radius:33px;overflow:hidden;background:#151515;box-shadow:0 50px 100px rgba(0,0,0,.7)}
 #card::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 2px rgba(255,255,255,.2),inset 0 3px 0 rgba(255,255,255,.28)}
 #card img{width:100%;height:100%;display:block}
 #sheen{position:absolute;inset:-20%;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.2) 50%,transparent 58%)}
 #cap{left:0;right:0;top:1010px;text-align:center;font-size:64px;font-weight:600;letter-spacing:-.02em}
-#rings{inset:0;width:1080px;height:1920px}
+#rings{overflow:visible;inset:0;width:1080px;height:1920px}
 #phone{left:260px;top:600px;width:560px;height:1150px;border-radius:86px;padding:14px;background:linear-gradient(135deg,#8b8b92,#3a3a40 22%,#26262a 60%,#77777e);box-shadow:0 60px 140px rgba(0,0,0,.75)}
 #scr{position:relative;width:100%;height:100%;border-radius:73px;background:#000;overflow:hidden;border:7px solid #000}
 #scr>*{position:absolute}
@@ -34,7 +34,7 @@ body{position:absolute;left:50%;top:50%;width:1080px;height:1920px;background:#0
 .it{display:flex;justify-content:space-between;font-size:34px;font-weight:600;padding:25px 0;border-top:2px solid #e2ded8}.it b{font-weight:500;color:#6b635a}
 .end{left:0;right:0;text-align:center;font-weight:650;letter-spacing:-.03em;font-size:124px;line-height:1.05}
 #e1{top:770px}#e2{top:908px;}#e3{top:1130px;font-size:38px;letter-spacing:.22em;text-indent:.22em;color:#a3a3ab;font-weight:600}
-#blk{inset:0;background:#08080a}
+#blk{inset:-3000px;background:#08080a}
 </style></head><body><div id="s">
 <div id="light"></div><svg id="rings"></svg>
 <div id="card"><img src="card.png"><div id="sheen"></div></div>
